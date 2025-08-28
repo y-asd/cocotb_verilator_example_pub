@@ -1,0 +1,8 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1756287573" />
+    <testcase name="test_addition" classname="test_top" file="/home/yasada/work/logic_design/cocotb_verilator_example/test/test_top.py" lineno="6" time="0.00266265869140625" sim_time_ns="20.0" ratio_time="7511.289398280803">
+      <failure error_type="AssertionError" error_msg="assert 0 == ((242 + 105) &amp; 255)&#10; +  where 0 = LogicArray('00000000', Range(7, 'downto', 0)).integer&#10; +    where LogicArray('00000000', Range(7, 'downto', 0)) = LogicArrayObject(top.y).value&#10; +      where LogicArrayObject(top.y) = HierarchyObject(top).y" />
+    </testcase>
+  </testsuite>
+</testsuites>
